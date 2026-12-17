@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>官网91_品牌官网建设_官网91企业展示门户</title>
+<meta name="description" content="官网91，专注品牌官网与展示门户建设，提供响应式官网设计、内容运营、SEO优化与访问体验提升方案，助力企业打造可信赖的线上窗口。">
+<meta name="keywords" content="官网91,品牌官网建设,官网91企业展示门户,响应式官网,官网设计,SEO优化">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="官网91_品牌官网建设_官网91企业展示门户">
+<meta property="og:description" content="官网91提供品牌官网、展示门户与内容运营服务，帮助企业在搜索与访问场景中获得更清晰的品牌呈现。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guanwang91.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "官网91",
+  "url": "https://www.guanwang91.example/",
+  "logo": "https://www.guanwang91.example/assets/logo.png",
+  "description": "官网91是品牌官网与展示门户建设服务品牌，提供响应式官网设计、内容运营、SEO优化与访问体验提升方案。",
+  "foundingDate": "2018",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://www.guanwang91.example/about",
+    "https://www.guanwang91.example/cases"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c6e;
+  --brand-2:#1a8a9a;
+  --brand-3:#e6f5f7;
+  --accent:#f26b4e;
+  --ink:#18242b;
+  --muted:#5c6b73;
+  --line:#dfe8eb;
+  --bg:#f8fbfc;
+  --card:#ffffff;
+  --shadow:0 12px 30px rgba(15,92,110,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Microsoft YaHei","PingFang SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(248,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(15,92,110,.25);
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.55rem .8rem;border-radius:10px;color:var(--muted);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-3);color:var(--brand)}
+.nav-links a.active{color:var(--brand);background:var(--brand-3);font-weight:700}
+.nav-cta{
+  display:inline-block;background:var(--brand);color:#fff!important;padding:.55rem 1rem!important;
+  border-radius:999px!important;font-weight:700;
+  box-shadow:0 8px 18px rgba(15,92,110,.22);
+}
+.nav-cta:hover{background:#0b4857!important}
+.menu-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;
+  align-items:center;justify-content:center;cursor:pointer;color:var(--brand);font-size:1.2rem;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf7f9 0%,#f8fbfc 55%,#ffffff 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(26,138,154,.18),rgba(26,138,154,0));
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.85rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:0 4px 12px rgba(15,92,110,.07);
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:.2rem 0 1rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--muted);max-width:38em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.3rem;border-radius:12px;border:1px solid transparent;cursor:pointer;
+  font-weight:700;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(15,92,110,.22)}
+.btn-primary:hover{background:#0b4857;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);background:var(--brand-3);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);transform:rotate(.4deg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:var(--muted);padding:.7rem .3rem .2rem}
+
+/* section base */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-tag{color:var(--brand-2);font-weight:800;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.3rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.15rem;margin:.2rem 0 .5rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 4px 14px rgba(15,92,110,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfdde2}
+.card .ic{
+  width:46px;height:46px;border-radius:12px;background:var(--brand-3);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;font-size:1rem;
+}
+.card p{color:var(--muted);margin:.3rem 0 0;font-size:.95rem}
+
+/* filter/search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;min-width:240px;flex:1 1 260px}
+.search-box input{border:0;outline:0;flex:1;font:inherit;color:var(--ink);background:transparent}
+.search-box input::placeholder{color:#9aa9b0}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.38rem .9rem;cursor:pointer;font-size:.86rem;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.86rem;color:var(--muted);margin-top:1rem}
+.empty-note{display:none;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+/* project cards */
+.proj-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.proj-card img{aspect-ratio:16/10;object-fit:cover}
+.proj-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.proj-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.chip{font-size:.75rem;background:var(--brand-3);color:var(--brand);padding:.2rem .6rem;border-radius:999px;font-weight:700}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;cursor:pointer;
+  font-size:.85rem;color:var(--muted);display:inline-flex;gap:.35rem;align-items:center;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff2ee;border-color:var(--accent);color:#c7462c;font-weight:700}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;cursor:pointer;
+  font-size:.85rem;color:var(--muted);transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.saved{background:var(--brand-3);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:#cde4e8;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* split content */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.65rem;color:var(--muted);font-size:.96rem}
+.check-list li::before{content:"✓";color:var(--brand-2);font-weight:800;flex:0 0 auto}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--muted);font-size:.95rem;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.1rem 1rem}
+
+/* testimonial */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.3rem}
+.quote p{color:var(--muted);font-size:.95rem;margin:0 0 .9rem}
+.quote .who{display:flex;align-items:center;gap:.6rem;font-size:.88rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.who b{display:block;color:var(--ink)}
+.who span{color:var(--muted);font-size:.8rem}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(130deg,#0f5c6e,#1a8a9a);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(15,92,110,.24);
+}
+.cta-band h2{color:#fff;margin:.2rem 0 .6rem}
+.cta-band p{color:rgba(255,255,255,.86);margin:0;max-width:44em}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eaf7f9}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+
+/* footer */
+.site-footer{background:#0d2a33;color:#c7d8dd;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c1c8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9b1;
+}
+.copy-btn,.to-top{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#c7d8dd;border-radius:8px;
+  padding:.35rem .75rem;cursor:pointer;font-size:.82rem;transition:all .18s;
+}
+.copy-btn:hover,.to-top:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* floating */
+.to-top{position:fixed;right:1rem;bottom:1rem;z-index:60;background:var(--brand);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#0b4857;transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:#17333b;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.2rem;display:none;
+    box-shadow:0 14px 26px rgba(15,92,110,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem}
+  .nav-cta{text-align:center;margin:.3rem .4rem}
+  .grid-3,.grid-2,.quote-grid,.steps,.split,.cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .section-head{margin-bottom:1.4rem}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="logo" href="#top" aria-label="官网91首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>官网91</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#cases">项目案例</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#insight">品牌观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>品牌官网 · 展示门户 · 内容运营</span>
+        <h1 id="heroTitle">官网91，把企业真正的<span class="hl">品牌实力</span>搬上屏幕</h1>
+        <p class="lead">官网91面向成长型企业与区域品牌，提供从策略梳理、视觉设计到内容运营的一体化官网解决方案。我们相信，一个可信、清晰、易读的官网，是客户在搜索之后遇见品牌的第一现场，也是长期积累信任的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约官网诊断</a>
+          <a class="btn btn-ghost" href="#cases">查看官网91案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>260+</b><span>已交付官网项目</span></div>
+          <div class="stat"><b>8年</b><span>品牌官网服务经验</span></div>
+          <div class="stat"><b>96%</b><span>客户续约与推荐率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="官网91团队在会议桌前讨论品牌官网的信息架构与视觉方案" loading="lazy" width="900" height="675">
+        <figcaption>官网91项目组正在梳理品牌官网的栏目结构与内容优先级。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Services</span>
+        <h2 id="servicesTitle">官网91的四项核心服务</h2>
+        <p>我们把官网视为一套长期运转的品牌系统，而不是一次性的页面交付。围绕“看得懂、找得到、愿意留下”的目标，官网91将服务拆分为策略、设计、内容与体验四个层面。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">01</div>
+          <h3>品牌官网策略</h3>
+          <p>从业务构成、客户决策路径与竞品表达切入，明确官网91项目的主线叙事、栏目关系与转化目标，避免官网变成企业简介的简单堆叠。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">02</div>
+          <h3>响应式视觉设计</h3>
+          <p>以移动端优先的思路构建版式与组件体系，兼顾桌面、平板与手机三端阅读节奏，让品牌色彩、字体与留白保持一致的专业感。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">03</div>
+          <h3>内容与SEO优化</h3>
+          <p>围绕品牌关键词组织标题、摘要与正文结构，建立清晰的语义化层级，让官网91客户的内容既能被搜索引擎理解，也能被访客快速扫读。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">04</div>
+          <h3>体验与性能提升</h3>
+          <p>优化图片加载、首屏渲染与交互反馈，减少不必要的等待与干扰。流畅的访问体验，往往比华丽的动效更能增强客户对品牌的信心。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">05</div>
+          <h3>门户内容栏目规划</h3>
+          <p>针对展示门户型官网，官网91提供案例栏目、资讯栏目与专题页面的组织方式，帮助长期内容沉淀形成稳定的浏览路径。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">06</div>
+          <h3>上线后运营支持</h3>
+          <p>包括数据观察、内容更新建议、活动页搭建与阶段性体验复盘，让官网91交付的品牌官网在上线之后仍然保持活跃与准确。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Cases</span>
+        <h2 id="casesTitle">官网91近期项目案例</h2>
+        <p>以下案例展示了官网91在不同行业中的官网表达方式。你可以按行业标签筛选，或直接搜索项目名称、关键词定位感兴趣的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="caseSearch">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例名称、行业或关键词" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="按行业筛选案例">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="制造">制造业</button>
+          <button class="tag-btn" data-tag="消费">消费品</button>
+          <button class="tag-btn" data-tag="服务">专业服务</button>
+          <button class="tag-btn" data-tag="科技">科技</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="caseGrid">
+        <article class="card proj-card" data-tag="制造" data-keywords="精密制造 官网 展示门户">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="精密制造企业官网91案例首页截图，展示产线能力与交付数据" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <span class="chip">制造业</span>
+            <h3>恒拓精密：产线能力门户</h3>
+            <p>重构产品分类与技术参数页面，将交付能力前置，移动端询盘转化明显提升。</p>
+            <div class="proj-meta">
+              <button class="like-btn" type="button" data-count="128">👍 <span>128</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card proj-card" data-tag="消费" data-keywords="茶饮 品牌官网 故事">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="茶饮品牌官网91案例首页，展示产品系列与门店氛围照片" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <span class="chip">消费品</span>
+            <h3>叶叙茶饮：品牌故事官网</h3>
+            <p>以产地、工艺与人物故事串联栏目，官网91帮助品牌形成更有温度的视觉记忆。</p>
+            <div class="proj-meta">
+              <button class="like-btn" type="button" data-count="214">👍 <span>214</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card proj-card" data-tag="服务" data-keywords="咨询 专业服务 官网">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="专业服务公司官网91案例页面，团队介绍与服务体系并排展示" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <span class="chip">专业服务</span>
+            <h3>朗言咨询：服务体系官网</h3>
+            <p>用清晰的服务地图替代冗长介绍，访客在三屏内即可理解服务边界与合作方式。</p>
+            <div class="proj-meta">
+              <button class="like-btn" type="button" data-count="96">👍 <span>96</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card proj-card" data-tag="科技" data-keywords="软件 官网 产品介绍">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="科技公司官网91案例首页，产品界面与数据能力板块" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <span class="chip">科技</span>
+            <h3>楠石科技：产品能力官网</h3>
+            <p>围绕核心产品与应用场景重组内容，官网91同步优化了性能与移动端加载速度。</p>
+            <div class="proj-meta">
+              <button class="like-btn" type="button" data-count="173">👍 <span>173</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card proj-card" data-tag="制造" data-keywords="新材料 官网 案例">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="新材料企业官网91案例，展示材料样品与检测流程" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <span class="chip">制造业</span>
+            <h3>启岳新材：技术档案门户</h3>
+            <p>把检测报告与工艺说明标准化呈现，让专业客户更快找到需要的信息。</p>
+            <div class="proj-meta">
+              <button class="like-btn" type="button" data-count="84">👍 <span>84</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card proj-card" data-tag="消费" data-keywords="家居 官网 视觉">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="家居品牌官网91案例，空间摄影与产品目录页面" loading="lazy" width="800" height="500">
+          <div class="proj-body">
+            <span class="chip">消费品</span>
+            <h3>栖木家居：生活方式官网</h3>
+            <p>通过场景化摄影与产品目录的配合，官网91让线上浏览更接近线下体验的质感。</p>
+            <div class="proj-meta">
+              <button class="like-btn" type="button" data-count="151">👍 <span>151</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的案例，换一个关键词试试，或选择“全部”查看官网91完整案例。</p>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示 6 个官网91案例项目。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Process</span>
+        <h2 id="processTitle">官网91如何交付一个品牌官网</h2>
+        <p>官网91坚持“先想清楚，再做漂亮”的顺序。每个项目都从业务目标与真实访客场景出发，让设计决策有据可依，也让后续维护更省力。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求与诊断</h3>
+          <p>梳理现有官网的问题、业务重点与客户关注点，明确官网91项目要解决的核心命题。</p>
+        </article>
+        <article class="step">
+          <h3>结构与内容</h3>
+          <p>确定栏目层级、页面清单与内容分工，形成可执行的官网内容框架与写作指引。</p>
+        </article>
+        <article class="step">
+          <h3>视觉与开发</h3>
+          <p>完成组件规范与响应式页面实现，官网91在细节上关注可读性、加载速度与操作反馈。</p>
+        </article>
+        <article class="step">
+          <h3>上线与复盘</h3>
+          <p>上线后观察访问路径与停留情况，持续优化内容表达，让官网91项目保持长期生命力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container split">
+      <div>
+        <span class="section-tag">Insight</span>
+        <h2 id="insightTitle">品牌官网的信任感，来自这些细节</h2>
+        <p>访客打开官网的几秒之内，会同时判断三件事：这是不是我要找的品牌、这家公司是否专业可靠、接下来该做什么。官网91在长期实践中发现，真正拉开差距的往往不是炫目的效果，而是信息秩序。</p>
+        <p>清晰的标题层级、稳定的视觉节奏、准确的图片说明与顺畅的导航路径，共同构成了品牌的专业印象。当客户从搜索结果进入官网，能在短时间内找到案例、能力与联系方式，信任就已经开始建立。</p>
+        <ul class="check-list">
+          <li>每屏只传递一个核心信息，避免内容互相争抢注意力。</li>
+          <li>案例与能力描述尽量具体，用事实替代空泛的形容词。</li>
+          <li>移动端优先考虑按钮可达性与字号可读性。</li>
+          <li>图片与文字说明保持一致，让内容经得起细读。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="官网91设计团队在双屏前检查品牌官网的排版细节与响应式效果" loading="lazy" width="900" height="900">
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Voices</span>
+        <h2 id="voicesTitle">来自官网91合作客户的反馈</h2>
+        <p>客户的真实评价，是官网91持续打磨服务方式的重要依据。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“新版官网把我们的技术优势讲得比销售还清楚，客户沟通时少解释了很多。”官网91在项目中对内容的认真程度超出预期。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">恒</span><span><b>陈明</b><span>恒拓精密 市场负责人</span></span></div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“移动端体验改善后，客户在微信里转发官网链接的频率明显变高。”官网91对细节的把控，让品牌呈现更统一。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">叶</span><span><b>林晓</b><span>叶叙茶饮 品牌经理</span></span></div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“从策略讨论到上线复盘，官网91的沟通都很透明，每个决定都知道为什么。”这也是我们持续合作的原因。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">朗</span><span><b>周珂</b><span>朗言咨询 创始合伙人</span></span></div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">官网91常见问题</h2>
+        <p>在启动品牌官网项目之前，客户最常关心的问题都与投入、周期和后续维护有关。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网91做一个企业官网通常需要多长时间？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规品牌官网项目周期约六至十周，取决于栏目数量、内容准备程度与审核节奏。官网91会在启动阶段给出明确的里程碑，帮助双方对齐时间预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网内容不足，官网91能否协助整理文案？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。官网91会提供内容提纲与写作建议，并对客户提供的原始资料进行结构梳理与语言优化，确保官网表达清晰、可信、可读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网91如何兼顾搜索引擎优化与视觉设计？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两者并不冲突。官网91在内容结构中安排合理的标题层级与描述信息，同时保证视觉设计留有呼吸空间，让优美的呈现与良好的可检索性并存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网上线后，后续内容更新方便吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>官网91会为常用内容模块提供清晰的编辑方式与说明文档，客户团队可以完成日常更新。遇到活动页或专题需求，也可由官网91协助搭建。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="section-tag" style="color:#bfe6ec">Get Started</span>
+          <h2 id="contactTitle">让官网91为你的品牌官网做一次诊断</h2>
+          <p>提交你的官网现状与目标，官网91会在两个工作日内回复一份简要诊断建议，包括信息结构、内容表达与访问体验三方面的改进方向。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#cases">先看官网91案例</a>
+          <button class="btn btn-primary" type="button" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>官网91</h3>
+        <p>官网91专注品牌官网与展示门户建设，帮助企业把专业能力、真实案例与品牌气质呈现在屏幕上。</p>
+        <p>服务时间：周一至周五 09:00 - 18:00</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#services">品牌官网策略</a></li>
+          <li><a href="#services">响应式视觉设计</a></li>
+          <li><a href="#services">内容与SEO优化</a></li>
+          <li><a href="#services">上线后运营支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#insight">品牌观察</a></li>
+          <li><a href="#voices">客户反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@guanwang91.example</li>
+          <li>电话：400-000-9191</li>
+          <li>地址：城市中心商务区 A 座 18 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 官网91 品牌官网建设与展示门户服务</span>
+      <span>
+        <button class="copy-btn" type="button" id="copyFooter">复制链接</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.closest('a')){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','打开导航菜单');
+    }
+  });
+
+  /* active nav on scroll */
+  var sections = ['top','services','cases','process','insight','faq','contact'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  function setActive(){
+    var y = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) current = id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      if(href === current && !a.classList.contains('nav-cta')){
+        a.classList.add('active');
+      } else if(!a.classList.contains('nav-cta')){
+        a.classList.remove('active');
+      }
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* case filter + search */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .proj-card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('caseSearch');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var tagOk = activeTag === 'all' || tag === activeTag;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前展示 ' + visible + ' 个官网91案例项目。';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* like + favorite */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  function copyLink(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    }else{ fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('copyFooter').addEventListener('click', copyLink);
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
